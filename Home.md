@@ -1,0 +1,4 @@
+|sl no|project/idea|functions/working|components|mechanisms\principle|link/cite|Team member roll number & name|
+|-----|------------|-----------------|----------|--------------------|---------|------------------------------|
+|01|Automatic Loading And Unloading|Loading And Unloading|cardboards,wires etc||youtube|1,306,Ritika M Patil|
+|02|Automatic Loading And Unloading|Loading And Unloading|dc motor,wheel,pully,power supply unit,etc||own pdf|1,306,Ritika M Patil|
